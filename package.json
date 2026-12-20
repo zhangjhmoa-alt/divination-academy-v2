@@ -1,0 +1,23 @@
+{
+  "name": "divination-academy",
+  "version": "1.0.0",
+  "description": "跨文化传统命理与占卜零基础系统学习网站（iPhone / iPad 优化版）",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "qa": "node scripts/qa-check.mjs",
+    "preview": "python3 -m http.server 4173 --directory dist"
+  },
+  "keywords": [
+    "divination",
+    "astrology",
+    "bazi",
+    "ziwei",
+    "vedic",
+    "horasat",
+    "saju",
+    "tarot",
+    "pwa"
+  ],
+  "license": "MIT"
+}

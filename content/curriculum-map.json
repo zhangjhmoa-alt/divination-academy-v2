@@ -1,0 +1,420 @@
+{
+  "siteTitle": "万象命理学院",
+  "subtitle": "跨文化传统命理与占卜零基础系统课程",
+  "modules": [
+    {
+      "id": "foundations",
+      "order": 0,
+      "title": "模块零：跨文化命理前置通识与延伸知识库",
+      "shortTitle": "前置通识",
+      "icon": "🧭",
+      "chapters": [
+        {
+          "id": "f0-wuxing-ganzhi",
+          "dir": "00-foundations",
+          "title": "0.1 中式术数底层：阴阳五行生克制化、天干地支合冲刑害破与真太阳时",
+          "topics": [
+            "阴阳本质",
+            "五行相生相克相乘相侮",
+            "旺相休囚死",
+            "十天干五合四冲",
+            "十二地支合冲刑害破与藏干",
+            "六十甲子与空亡",
+            "真太阳时与节气交节"
+          ],
+          "classics": [
+            "《白虎通义》",
+            "《三命通会》",
+            "《子平真诠》"
+          ]
+        },
+        {
+          "id": "f0-bagua-time",
+          "dir": "00-foundations",
+          "title": "0.2 易经八卦与跨文化符号基石：先天/后天八卦、六十四卦速查与四元素数字",
+          "topics": [
+            "先天八卦数",
+            "后天八卦与洛书九宫",
+            "六十四卦八宫速查表",
+            "西方四元素（火土风水）",
+            "东西方 1–9 数字对照"
+          ],
+          "classics": [
+            "《京氏易传》",
+            "《梅花易数》",
+            "《The Pictorial Key to the Tarot》"
+          ]
+        },
+        {
+          "id": "f0-astrology-basics",
+          "dir": "00-foundations",
+          "title": "0.3 印泰与西方占星底层：黄道十二宫、行星吉凶本质、尊贵度与逆行度数",
+          "topics": [
+            "黄道十二宫与守护星",
+            "自然吉凶星与功能性吉凶星",
+            "庙旺落陷与入垣游走",
+            "黄道度数与焦伤",
+            "行星逆行实战判读"
+          ],
+          "classics": [
+            "《Brihat Parashara Hora Shastra》",
+            "《Phaladeepika》",
+            "《Christian Astrology》"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chinese",
+      "order": 1,
+      "title": "模块一：中国传统相术与术数主流体系",
+      "shortTitle": "中国体系",
+      "icon": "☯",
+      "chapters": [
+        {
+          "id": "cn-face-basics",
+          "dir": "01-chinese/01-face-reading",
+          "title": "1.1 中国面相学（上）：基础框架与空间定位",
+          "topics": [
+            "三停（上中下停）",
+            "五官（审辨、监察、保寿、采听、出纳）",
+            "十二宫位图解",
+            "五岳四渎",
+            "脸型五行分类"
+          ],
+          "classics": [
+            "《麻衣神相》",
+            "《柳庄相法》",
+            "《冰鉴》"
+          ]
+        },
+        {
+          "id": "cn-face-advanced",
+          "dir": "01-chinese/01-face-reading",
+          "title": "1.2 中国面相学（下）：流年气色与五官细节实战",
+          "topics": [
+            "流年百岁图",
+            "气色辨别",
+            "眉眼鼻口耳细节",
+            "常见纹痣断法"
+          ],
+          "classics": [
+            "《麻衣神相》",
+            "《神相全编》",
+            "《冰鉴》"
+          ]
+        },
+        {
+          "id": "cn-palmistry",
+          "dir": "01-chinese/02-palmistry",
+          "title": "1.3 中国手相学：掌形、八卦九宫与主辅纹路",
+          "topics": [
+            "手型分类（金木水火土/掌形）",
+            "左右手分工原则",
+            "八卦九宫与掌丘分布",
+            "三大主线（生命线、智慧线、感情线）",
+            "重要辅线（事业线、成功线、婚姻线、健康线）",
+            "特殊符号（岛纹、十字纹、星纹、锁链纹）与流年推算"
+          ],
+          "classics": [
+            "《神相全编·手相》",
+            "《麻衣神相·掌纹》"
+          ]
+        },
+        {
+          "id": "cn-bazi",
+          "dir": "01-chinese/03-bazi",
+          "title": "1.4 四柱八字（子平法）：排盘逻辑与十神格局",
+          "topics": [
+            "阴阳五行生克",
+            "天干地支与藏干",
+            "排盘逻辑（年月日时）",
+            "十神含义与推导",
+            "日主强弱与格局/用神基础",
+            "大运流年看法"
+          ],
+          "classics": [
+            "《渊海子平》",
+            "《三命通会》",
+            "《子平真诠》"
+          ]
+        },
+        {
+          "id": "cn-ziwei",
+          "dir": "01-chinese/04-ziwei",
+          "title": "1.5 紫微斗数：十二宫、十四主星与四化读盘",
+          "topics": [
+            "十二宫位",
+            "十四主星及辅煞星基础",
+            "三方四正",
+            "四化（禄权科忌）基本读盘逻辑"
+          ],
+          "classics": [
+            "《紫微斗数全书》"
+          ]
+        },
+        {
+          "id": "cn-liuyao",
+          "dir": "01-chinese/05-divination",
+          "title": "1.6 六爻纳甲：摇卦起卦、装卦原理与断卦核心",
+          "topics": [
+            "起卦方法（铜钱摇卦、时间起卦）",
+            "装卦原理（纳甲、世应、六亲、六神）",
+            "断卦核心（用神、日月建、动变爻、空亡与墓绝入门）"
+          ],
+          "classics": [
+            "《增删卜易》",
+            "《卜筮正宗》"
+          ]
+        },
+        {
+          "id": "cn-meihua-qimen",
+          "dir": "01-chinese/05-divination",
+          "title": "1.7 梅花易数与奇门遁甲 / 大六壬入门导览",
+          "topics": [
+            "梅花易数：先天八卦万物类象",
+            "梅花易数：体用生克断法",
+            "奇门遁甲核心框架与排盘要素",
+            "大六壬核心框架与入门认知路径"
+          ],
+          "classics": [
+            "《梅花易数》",
+            "《奇门遁甲统宗》",
+            "《大六壬指南》"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "indian",
+      "order": 2,
+      "title": "模块二：印度主流算命与占卜方法",
+      "shortTitle": "印度体系",
+      "icon": "ॐ",
+      "chapters": [
+        {
+          "id": "in-jyotish-core",
+          "dir": "02-indian/01-vedic-astrology",
+          "title": "2.1 印度吠陀占星（上）：恒星黄道、九曜与二十七星宿",
+          "topics": [
+            "恒星黄道 Sidereal vs 回归黄道",
+            "岁差 Ayanamsa（Lahiri 等流派）",
+            "上升点 Lagna",
+            "九曜 Navagraha（含罗睺 Rahu 与计都 Ketu）",
+            "十二宫位",
+            "二十七星宿 Nakshatra"
+          ],
+          "classics": [
+            "《Brihat Parashara Hora Shastra (BPHS)》"
+          ]
+        },
+        {
+          "id": "in-jyotish-dasha",
+          "dir": "02-indian/01-vedic-astrology",
+          "title": "2.2 印度吠陀占星（下）：大运系统与南北印度星盘读盘",
+          "topics": [
+            "Vimshottari Dasha（120年大运时间系统）",
+            "北印度钻石盘样式识别",
+            "南印度方格盘样式识别",
+            "新手标准读盘步骤"
+          ],
+          "classics": [
+            "《Brihat Parashara Hora Shastra (BPHS)》",
+            "《Phaladeepika》"
+          ]
+        },
+        {
+          "id": "in-palmistry-numerology",
+          "dir": "02-indian/02-hast-samudrika",
+          "title": "2.3 印度手相术（Hast Samudrika）与印度数字命理（Vedic Numerology）",
+          "topics": [
+            "印度手相与中式手相的异同",
+            "行星掌丘对应体系",
+            "印度数字命理核心计算法（灵魂数/命运数/姓名数）",
+            "九宫数字与行星对应含义"
+          ],
+          "classics": [
+            "《Samudrika Shastra》"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thai",
+      "order": 3,
+      "title": "模块三：泰国主流算命与占卜方法",
+      "shortTitle": "泰国体系",
+      "icon": "☸",
+      "chapters": [
+        {
+          "id": "th-horasat",
+          "dir": "03-thai/01-horasat",
+          "title": "3.1 泰式占星（Horasat）：本土化演变与行星数字星盘",
+          "topics": [
+            "源于印度占星的本土化演变",
+            "泰式圆形十二宫星盘结构",
+            "行星数字代号（1-9 与 0）解读"
+          ],
+          "classics": [
+            "《คัมภีร์สุริยยาตร์》(Suriya Yat)"
+          ]
+        },
+        {
+          "id": "th-lek-7-tua",
+          "dir": "03-thai/02-lek-7-tua",
+          "title": "3.2 七数命理（Lek 7 Tua）：三行排盘与九基宫位推演",
+          "topics": [
+            "三行（出生日、泰历月、地支年）数字排盘",
+            "第四行合计与九基（9 ฐาน）拓展排盘",
+            "21宫位（อัตตะ 至 พยายะ）推演逻辑"
+          ],
+          "classics": [
+            "泰国传统七数命理教材《เลข 7 ตัว 9 ฐาน》"
+          ]
+        },
+        {
+          "id": "th-phra-pracham-wan",
+          "dir": "03-thai/03-phra-pracham-wan",
+          "title": "3.3 星期守护佛与七曜文化（Phra Pracham Wan）",
+          "topics": [
+            "周一至周日（含周三白天/周三夜晚）八尊守护佛",
+            "对应性格特征、幸运色、忌讳色与吉凶日"
+          ],
+          "classics": [
+            "泰国佛教民俗文献"
+          ]
+        },
+        {
+          "id": "th-folk-divination",
+          "dir": "03-thai/04-thai-folk",
+          "title": "3.4 泰式现代民俗占卜：手机号数字、暹罗签与佛牌文化",
+          "topics": [
+            "泰国数字命理（手机号/幸运数字组合规则）",
+            "暹罗签（Siam Si）求签与解签文化",
+            "高僧问事与佛牌文化的客观脉络"
+          ],
+          "classics": [
+            "泰国当代民俗文化资料"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "korean",
+      "order": 4,
+      "title": "模块四：韩国主流算命与占卜方法",
+      "shortTitle": "韩国体系",
+      "icon": "☰",
+      "chapters": [
+        {
+          "id": "kr-saju",
+          "dir": "04-korean/01-saju",
+          "title": "4.1 韩国四柱（Saju）：中韩异同、十二运星与婚恋合婚（궁합）",
+          "topics": [
+            "与中式八字的共通框架",
+            "韩国本土特色（十二运星、神煞常用度）",
+            "现代婚恋合婚（궁합）逻辑"
+          ],
+          "classics": [
+            "《명리정종》及韩国现代四柱命理教材"
+          ]
+        },
+        {
+          "id": "kr-tojeong",
+          "dir": "04-korean/02-tojeong-bigyeol",
+          "title": "4.2 《土亭秘诀》（Tojeong Bigyeol）：144 卦排算与年度查表",
+          "topics": [
+            "作者李之菡与历史渊源",
+            "上卦（÷8）、中卦（÷6）、下卦（÷3）取余数排算公式",
+            "144 卦年度运势查表与逐月解读逻辑"
+          ],
+          "classics": [
+            "李之菡《土亭秘诀》"
+          ]
+        },
+        {
+          "id": "kr-gwansang-sinjeom",
+          "dir": "04-korean/03-gwansang",
+          "title": "4.3 韩国观相术（动物相）与神占（Sinjeom）巫俗科普",
+          "topics": [
+            "韩国观相术与中式面相的传承关系",
+            "典型动物相（狐狸相、小狗相、虎相、猫相、鹿相等）",
+            "神占（신점）与韩国萨满巫俗客观科普",
+            "常见占具（五方旗、米占、铜钱）与咨询流程"
+          ],
+          "classics": [
+            "韩国民俗学资料与《观相》文化研究"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tarot",
+      "order": 5,
+      "title": "模块五：塔罗占卜（主流伟特体系 RWS）",
+      "shortTitle": "塔罗体系",
+      "icon": "✦",
+      "chapters": [
+        {
+          "id": "tr-foundations",
+          "dir": "05-tarot/01-foundations",
+          "title": "5.1 塔罗基础认知：结构、四元素、数字学与正逆位思维",
+          "topics": [
+            "78张牌整体结构（22大+56小）",
+            "四元素（火土风水）与牌组对应",
+            "数字学（Ace-10 发展曲线）",
+            "正逆位多维解读原则（能量过盛/不足/内在化/延迟）"
+          ],
+          "classics": [
+            "Arthur Edward Waite《The Pictorial Key to the Tarot》(1910)"
+          ]
+        },
+        {
+          "id": "tr-major-arcana",
+          "dir": "05-tarot/02-major-arcana",
+          "title": "5.2 22 张大阿卡纳全解析（0号愚者 — 21号世界）",
+          "topics": [
+            "愚人之旅主线逻辑",
+            "全部22张大牌象征元素、核心牌义",
+            "感情/事业/财运正逆位实战表现"
+          ],
+          "classics": [
+            "《The Pictorial Key to the Tarot》",
+            "Rachel Pollack《Seventy-Eight Degrees of Wisdom》"
+          ]
+        },
+        {
+          "id": "tr-minor-arcana",
+          "dir": "05-tarot/03-minor-arcana",
+          "title": "5.3 56 张小阿卡纳全解析（权杖、圣杯、宝剑、星币 + 16 宫廷牌）",
+          "topics": [
+            "规律记忆法（元素×数字矩阵）",
+            "权杖组（Ace-10 + 4宫廷）",
+            "圣杯组（Ace-10 + 4宫廷）",
+            "宝剑组（Ace-10 + 4宫廷）",
+            "星币组（Ace-10 + 4宫廷）"
+          ],
+          "classics": [
+            "《The Pictorial Key to the Tarot》",
+            "《Seventy-Eight Degrees of Wisdom》"
+          ]
+        },
+        {
+          "id": "tr-spreads-practice",
+          "dir": "05-tarot/04-spreads-practice",
+          "title": "5.4 实战牌阵、提问规范与多牌串联解牌术",
+          "topics": [
+            "单张牌、时间之流/圣三角、二选一、爱情/关系牌阵、凯尔特十字",
+            "高质量提问规范",
+            "元素统计法与主牌比例法",
+            "多牌故事串联技巧"
+          ],
+          "classics": [
+            "Mary K. Greer《Tarot for Your Self》",
+            "《Seventy-Eight Degrees of Wisdom》"
+          ]
+        }
+      ]
+    }
+  ]
+}
